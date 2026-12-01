@@ -138,15 +138,15 @@
     "last_checked": "2026-11-01"
   },
   {
-    "id": "犬市場-candy-palette-in-三井アウトレットパーク-岡崎-2026-12-12",
+    "id": "犬市場-candy-palette-in-三井アウトレットパーク岡崎-2026-12-12",
     "series_id": "inuichiba",
-    "name": "犬市場 Candy palette in 三井アウトレットパーク 岡崎",
+    "name": "犬市場 Candy palette in 三井アウトレットパーク岡崎",
     "prefecture": "愛知県",
-    "venue": "三井アウトレットパーク 岡崎",
-    "address": "",
+    "venue": "三井アウトレットパーク岡崎",
+    "address": "愛知県岡崎市舞木町金森200",
     "start_date": "2026-12-12",
     "end_date": "2026-12-13",
-    "source_url": "https://inuichiba.com/",
+    "source_url": "https://pets-support.com/dog-event/",
     "venue_type": "商業施設",
     "admission": "不明",
     "booth_count": null,
@@ -154,11 +154,11 @@
       "status": "predicted",
       "min": 3000,
       "max": 7000,
-      "basis": "商業施設（三井アウトレットパーク）での開催のため、専有スペースは屋内展示場より狭く、イベント目的の来場者は限定的と推定。施設の通常来客の流入がある一方で、わんにゃんドーム（屋内有料展示会で2日間1.5〜2万人）ほどの規模にはならないと考えられます。",
-      "collected_at": "2026-11-01"
+      "basis": "商業施設内での開催で、わんにゃんドーム（屋内展示場・有料、2日間1.5～2万人規模）とは異なり、施設の通常来客流入と限定的な専有スペースを考慮して保守的に推定。",
+      "collected_at": "2026-12-02"
     },
     "calendar_event_id": "n93rpa44tdgag1uvbgboaghovc",
-    "last_checked": "2026-11-01"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "犬祭りテラス-2026-12-13",
@@ -181,7 +181,7 @@
       "collected_at": "2026-08-29"
     },
     "calendar_event_id": "f6cf8jkvcq367avfmontpc6kqo",
-    "last_checked": "2026-11-01"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "わんにゃんドーム2027-2027-02-13",
@@ -204,7 +204,7 @@
       "collected_at": "2026-08-14"
     },
     "calendar_event_id": "vb6tb3bq3o03q475dqcjmqp4ls",
-    "last_checked": "2026-11-01"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "犬祭り-テラスゲート土岐--2026-08-29",
@@ -506,12 +506,12 @@
     "last_checked": "2026-11-01"
   },
   {
-    "id": "第16回-インターペット東京-2027-04-01",
+    "id": "インターペット東京2027-2027-04-01",
     "series_id": "interpets_tokyo",
-    "name": "第16回 インターペット東京",
+    "name": "インターペット東京2027",
     "prefecture": "東京都",
-    "venue": "東京ビッグサイト",
-    "address": "東京都江東区有明3-11-1",
+    "venue": "東京ビッグサイト 東展示棟",
+    "address": "東京都江東区有明三丁目11番1号",
     "start_date": "2027-04-01",
     "end_date": "2027-04-04",
     "source_url": "https://interpets.jp.messefrankfurt.com/tokyo/ja/facts-figures.html",
@@ -522,11 +522,11 @@
       "status": "predicted",
       "min": 25000,
       "max": 40000,
-      "basis": "屋内展示場・有料のペットイベント。わんにゃんドーム（2日間1.7〜1.9万人）を参考にしつつ、開催期間が4日間と倍の長さであり、東京ビッグサイトという大規模会場での実施を踏まえて、保守的に2.5〜4万人と推定します。",
-      "collected_at": "2026-10-01"
+      "basis": "屋内展示場・有料イベントで4日間開催。わんにゃんドーム（2日間で1.8〜1.9万人）の実績を参考に、開催日数が2日間増加することから、単純に日数按分（1日あたり8,000〜9,500人程度）で4日間分を推計し、かつインターペットは業界内でも大規模展示会であることを踏まえて上限を設定。",
+      "collected_at": "2026-12-02"
     },
     "calendar_event_id": "9d9dva3d88q1vhdhb9q5l1keek",
-    "last_checked": "2026-11-01"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "第56回-わんマルvison-2026-10-03",
@@ -710,7 +710,7 @@
       "collected_at": "2026-11-01"
     },
     "calendar_event_id": "as91rb89ib925qi2d04bl53n9k",
-    "last_checked": "2026-11-01"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "庄内緑地-ドッグランサイド-愛犬マルシェ-2026-11-07",
@@ -1079,5 +1079,74 @@
     },
     "calendar_event_id": "bti4tfhsrh9otdo6lo3g4qkrvs",
     "last_checked": "2026-11-01"
+  },
+  {
+    "id": "wan-wonderfulfesta東海-2027-02-13",
+    "series_id": null,
+    "name": "Wan!WonderfulFesta東海",
+    "prefecture": "愛知県",
+    "venue": "ラグナシア蒲郡",
+    "address": "愛知県蒲郡市海陽町2-3",
+    "start_date": "2027-02-13",
+    "end_date": "2027-02-14",
+    "source_url": "https://pets-support.com/dog-event/",
+    "venue_type": "その他・不明",
+    "admission": "不明",
+    "booth_count": null,
+    "attendance": {
+      "status": "predicted",
+      "min": 3000,
+      "max": 8000,
+      "basis": "ラグナシア蒲郡は商業施設（テーマパーク併設）であり、屋内展示場のような明確な入場管理とは異なると推定。入場料・ブース数不明のため、商業施設内イベントとして保守的に見積もり。わんにゃんドームの屋内有料展示会実績（2日間1.5〜2万人）から大幅に下方修正し、商業施設通常来客の流動性を考慮した範囲を設定。",
+      "collected_at": "2026-12-02"
+    },
+    "calendar_event_id": "41jp1s5r13ioujaedl5a5c0hc4",
+    "last_checked": "2026-12-02"
+  },
+  {
+    "id": "わんワンダーフェス-aichi-sky-expo-2027-01-10",
+    "series_id": null,
+    "name": "わんワンダーフェス/Aichi Sky Expo",
+    "prefecture": "愛知県",
+    "venue": "Aichi Sky Expo",
+    "address": "愛知県常滑市セントレア5丁目10番1号",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-10",
+    "source_url": "https://kimimo.jp/news/news-6000/",
+    "venue_type": "屋内展示場",
+    "admission": "不明",
+    "booth_count": null,
+    "attendance": {
+      "status": "predicted",
+      "min": 4000,
+      "max": 10000,
+      "basis": "Aichi Sky Expo での屋内展示場イベントで、同会場での実績「わんにゃんドーム2日間1.5～2万人」を参考に、1日開催かつ詳細情報が限定的なため、保守的に下半分の幅を設定。入場料有無や出展ブース数が不明なため、幅を広げて予測。",
+      "collected_at": "2026-12-02"
+    },
+    "calendar_event_id": "pd3vfe73dvjbfmc5e11f79cd94",
+    "last_checked": "2026-12-02"
+  },
+  {
+    "id": "わんワンダーフェスslow-イオンモール土岐-2027-02-13",
+    "series_id": null,
+    "name": "わんワンダーフェスSLOW/イオンモール土岐",
+    "prefecture": "岐阜県",
+    "venue": "イオンモール土岐",
+    "address": "岐阜県土岐市土岐津町土岐口1372番地の1",
+    "start_date": "2027-02-13",
+    "end_date": "2027-02-14",
+    "source_url": "https://kimimo.jp/news/news-6004/",
+    "venue_type": "商業施設",
+    "admission": "不明",
+    "booth_count": null,
+    "attendance": {
+      "status": "predicted",
+      "min": 1500,
+      "max": 3500,
+      "basis": "商業施設内での開催で、わんにゃんドーム（屋内展示場・有料）とは異なり、施設の通常来客による流入が見込まれる一方、専有スペース規模が限定的と推定。入場料・ブース数不明のため、幅を広げて保守的に予測。",
+      "collected_at": "2026-12-02"
+    },
+    "calendar_event_id": "iji8mh8t4ue7j6b7idos1faofk",
+    "last_checked": "2026-12-02"
   }
 ]
